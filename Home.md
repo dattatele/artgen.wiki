@@ -84,6 +84,10 @@ It will launch web view on http://localhost:5000/
 
 For cli interactive mode:
 
+```bash
+  artgen interactive_cli
+```
+
 ![Screenshot 2025-02-24 163847](https://github.com/user-attachments/assets/079a6c60-231d-4cd7-a315-8f648358a001)
 
 ## CLI Commands
