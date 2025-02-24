@@ -1,4 +1,6 @@
-# ArtGen Wiki
+# ArtGen Wiki 🚀🎨
+
+![Screenshot 2025-02-24 164032](https://github.com/user-attachments/assets/56957a9b-aa78-4def-981d-b50d74dbfb2e)
 
 Welcome to the **ArtGen** project wiki! Here you'll find a quick overview of the project, installation instructions, usage examples, and more.
 
@@ -33,6 +35,7 @@ Welcome to the **ArtGen** project wiki! Here you'll find a quick overview of the
 
 ## Features
 
+- **interactive**: web or cli mode generate ascii art and allow more controls.
 - **Generate ASCII art** from any keyword: `artgen generate_art "cat"`
 - **Stylize text** in various fonts: `artgen generate_word "Hello"`
 - **Fetch and save** images locally: `artgen generate_img "Sunflower"`
@@ -51,7 +54,7 @@ Welcome to the **ArtGen** project wiki! Here you'll find a quick overview of the
 3. Clone the ArtGen repository or install directly from PyPI:
 
 ```bash
-   pip install artgen
+   pip install artgen --upgrade
 ```
 or
 ```bash
@@ -72,6 +75,17 @@ After installation, you can run the artgen command from your terminal:
 artgen [COMMAND] "description or query"
 ```
 
+## Interactive Mode
+```bash
+  artgen interactive
+```
+It will launch web view on http://localhost:5000/
+![image](https://github.com/user-attachments/assets/a0c2a228-716c-4b03-bc1c-982321bc1d19)
+
+For cli interactive mode:
+
+![Screenshot 2025-02-24 163847](https://github.com/user-attachments/assets/079a6c60-231d-4cd7-a315-8f648358a001)
+
 ## CLI Commands
 
 1. **generate_art**
@@ -83,6 +97,8 @@ artgen [COMMAND] "description or query"
 artgen generate_art "sunflower"
 ```
 This will attempt to fetch an image of a sunflower, create ASCII art, and print it to the terminal.
+
+![Screenshot 2025-02-24 163528](https://github.com/user-attachments/assets/9309d108-8415-4ab0-9654-bf885449daa3)
 
 2. **generate_word**
 - Uses PyFiglet to create stylized text banners for your chosen word or phrase.
@@ -101,6 +117,8 @@ This prints a PyFiglet banner for "HELLO"
    artgen generate_img "sunflower"
 ```
 This saves the fetched sunflower image as ./images/sunflower.jpg and opens it.
+
+![Screenshot 2025-02-24 164458](https://github.com/user-attachments/assets/8f8c6d6e-f40e-43b9-8aa2-1422feaac9e7)
 
 
 ## Contributing
